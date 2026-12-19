@@ -1,41 +1,42 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=2000&color=FFC300&center=true&vCenter=true&width=600&lines=Patu!+%F0%9F%8C%9F+(Translation%3A+This+is+awesome!);Hungry+I+am.+Code+I+must.;Sleep%3F+No.+Coffee+and+commits%2C+I+choose.;The+Force+is+strong+with+this+repo.;AI+%2B+Security+%2B+Systems+%3D+%F0%9F%9A%80" alt="Grogu wisdom" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=2000&color=FFC300&center=true&vCenter=true&width=700&height=55&lines=Patu!+%F0%9F%8C%9F+This+is+awesome!;Hungry+I+am.+Code+I+must.;Coffee+and+commits%2C+I+choose.;AI+%2B+Security+%2B+Systems+%3D+%F0%9F%9A%80" alt="Grogu wisdom" />
 
-# 🌟 Welcome to My Galaxy 🌟
+<img src="images/grogu.png" alt="Grogu" width="200" style="border-radius: 50%;"/>
 
-<img src="images/grogu.png" alt="Grogu" width="250" style="border-radius: 50%; filter: drop-shadow(0 0 20px #FFC300);"/>
+# 🌟 Welcome to My Galaxy
 
 ### *This is the Way* 🛡️
 
-[![Profile Views](https://komarev.com/ghpvc/?username=linuxdevel&color=FFC300&style=for-the-badge&label=VISITORS)](https://github.com/linuxdevel)
+<p>
+<img src="https://komarev.com/ghpvc/?username=linuxdevel&color=FFC300&style=for-the-badge&label=VISITORS" alt="Profile views" />
+<img src="https://img.shields.io/badge/Focus-AI%20%2B%20Offensive%20Security-FFC300?style=for-the-badge" alt="Focus" />
+<img src="https://img.shields.io/badge/Mode-Systems%20%26%20Low--Level-FFC300?style=for-the-badge" alt="Systems" />
+</p>
+
+</div>
 
 ---
 
 ## 🗡️ The Armory — Tech Stack
 
-**Systems & Low-Level**
+<div align="center">
 
-![C](https://img.shields.io/badge/C-Professional-FFC300?style=for-the-badge&logo=c&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-Expert-FFC300?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-Scripting-FFC300?style=for-the-badge&logo=gnu-bash&logoColor=black)
+<img src="https://skillicons.dev/icons?i=c,cpp,linux,bash,java,ts,nodejs,docker,kubernetes,git,github,python&theme=dark" alt="Tech stack" />
 
-**Application Development**
+<br/><br/>
 
-![Java](https://img.shields.io/badge/Java-Professional-FFC300?style=for-the-badge&logo=openjdk&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-Strongly_Typed-FFC300?style=for-the-badge&logo=typescript&logoColor=black)
+**Proficiency**
 
-**Infrastructure & Security**
+![C](https://img.shields.io/badge/C-Professional-FFC300?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-Professional-FFC300?style=flat-square&logo=openjdk&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-Expert-FFC300?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-Scripting-FFC300?style=flat-square&logo=gnubash&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-Strongly_Typed-FFC300?style=flat-square&logo=typescript&logoColor=black)
+![Security](https://img.shields.io/badge/Penetration_Testing-Offensive-FFC300?style=flat-square&logo=hackthebox&logoColor=black)
+![Claude](https://img.shields.io/badge/Anthropic_Claude-Agentic_AI-FFC300?style=flat-square&logo=anthropic&logoColor=black)
 
-![Docker](https://img.shields.io/badge/Docker-Containers-FFC300?style=for-the-badge&logo=docker&logoColor=black)
-![DevOps](https://img.shields.io/badge/DevOps-CI%2FCD-FFC300?style=for-the-badge&logo=githubactions&logoColor=black)
-![Security](https://img.shields.io/badge/Penetration_Testing-Offensive_Security-FFC300?style=for-the-badge&logo=hack-the-box&logoColor=black)
-
-**AI & Automation** *(since June 2025)*
-
-![Claude](https://img.shields.io/badge/Anthropic_Claude-AI_Powered-FFC300?style=for-the-badge&logo=anthropic&logoColor=black)
-![AI](https://img.shields.io/badge/AI_Engineering-Agent_Workflows-FFC300?style=for-the-badge&logo=openai&logoColor=black)
-![Prompt](https://img.shields.io/badge/Prompt_Engineering-LLM_Integration-FFC300?style=for-the-badge&logo=probot&logoColor=black)
+</div>
 
 ---
 
@@ -43,10 +44,26 @@
 
 > ⚠️ *Stats reflect public repos only — most of the action happens behind closed doors.*
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=linuxdevel&theme=dark" alt="GitHub Stats" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=linuxdevel&theme=dark" alt="Top Languages" width="49%"/>
+<div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=linuxdevel&theme=dark&ring=FFC300&fire=FFC300&currStreakLabel=FFC300&background=0d1117&border=FFC300" alt="GitHub Streak" width="60%"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=linuxdevel&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=FFC300&icon_color=FFC300&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=linuxdevel&layout=compact&langs_count=8&hide_border=true&title_color=FFC300&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=linuxdevel&hide_border=true&background=0d1117&stroke=FFC300&ring=FFC300&fire=FFC300&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=FFC300&sideLabels=FFC300&dates=8b949e" alt="GitHub streak" width="60%" />
+
+<br/><br/>
+
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=linuxdevel&theme=gruvbox" alt="Repos per language" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=linuxdevel&theme=gruvbox" alt="Most commit language" />
+
+<br/>
+
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=linuxdevel&theme=gruvbox&utcOffset=1" alt="Productive time" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=linuxdevel&theme=gruvbox" alt="Profile details" />
+
+</div>
 
 ---
 
@@ -77,24 +94,20 @@ Since June 2025, AI has become a core part of the toolkit:
 
 ## 📜 Wisdom from the Foundling
 
-> *"Hungry I am. Code I must."*
-> — Grogu, probably
+> *"Hungry I am. Code I must."* — Grogu, probably
 
-> *"Sleep? No. Coffee and commits, I choose."*
-> — Grogu at 3 AM
+> *"Sleep? No. Coffee and commits, I choose."* — Grogu at 3 AM
 
-> *"The Force is strong with this repo."*
-> — Baby Yoda reviewing code
+> *"The Force is strong with this repo."* — Baby Yoda reviewing code
 
 ---
 
-## 💫 May the Force Be With You
+<div align="center">
+
+### 💫 May the Force Be With You
 
 *"I can bring you in warm, or I can bring you in cold."*
-
 But I prefer to bring you **quality code**. 🎯
-
----
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFC300&height=80&section=footer&fontColor=0d1117" width="100%"/>
 
